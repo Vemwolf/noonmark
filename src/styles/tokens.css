@@ -1,0 +1,69 @@
+/**
+ * NOONMARK: The Sundial Courtyard — Design System Tokens
+ * Curated sunlit Mediterranean travertine, sea-wash, terracotta, olive,
+ * brushed brass, and espresso-walnut ink. Zero external font URLs.
+ */
+
+:root {
+  /* Palette — Coastal Architecture & Letterpress Parchment */
+  --color-sea-outer: hsl(202, 26%, 64%);
+  --color-sea-deep: hsl(204, 28%, 52%);
+  --color-parchment: hsl(36, 36%, 90%);
+  --color-parchment-strong: hsla(37, 42%, 93%, 0.94);
+  --color-parchment-soft: hsla(36, 38%, 92%, 0.80);
+  --color-parchment-tint: hsl(36, 30%, 84%);
+  --color-travertine-lit: hsl(40, 44%, 83%);
+  --color-travertine-alt: hsl(37, 36%, 76%);
+  --color-mortar: hsl(33, 22%, 62%);
+  --color-shadow-cool: hsl(208, 28%, 27%);
+  --color-terracotta: hsl(18, 48%, 50%);
+  --color-terracotta-deep: hsl(17, 50%, 38%);
+  --color-olive-lit: hsl(86, 22%, 38%);
+  --color-olive-shade: hsl(92, 24%, 24%);
+  --color-brass-lit: hsl(42, 62%, 52%);
+  --color-brass-rule: hsl(37, 36%, 56%);
+  --color-brass-aged: hsl(36, 48%, 34%);
+  --color-brass-ink: hsl(34, 52%, 28%);
+  --color-moth-wing: hsl(45, 78%, 94%);
+  --color-moth-core: hsl(35, 88%, 62%);
+  --color-veridian: hsl(156, 38%, 42%);
+  --color-amber-glass: hsl(34, 82%, 54%);
+  --color-cistern: hsl(192, 34%, 52%);
+  --color-ink: hsl(28, 24%, 18%);
+  --color-ink-muted: hsl(29, 16%, 36%);
+  --color-ink-faint: hsla(28, 24%, 18%, 0.16);
+  --color-ink-hairline: hsla(28, 24%, 18%, 0.24);
+  --color-flare-copper: hsl(18, 76%, 50%);
+
+  /* Offline Verified System Font Stacks */
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Bitstream Charter", "Liberation Serif", Georgia, serif;
+  --font-ui: "Avenir Next", "Segoe UI", "Liberation Sans", "DejaVu Sans", system-ui, sans-serif;
+  --font-mono: "Liberation Mono", "DejaVu Sans Mono", ui-monospace, monospace;
+
+  /* Spacing & Sizing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 22px;
+  --space-6: 30px;
+  --space-7: 42px;
+
+  /* Subtle Architectural Radii (never bubbly pill spam) */
+  --radius-xs: 3px;
+  --radius-sm: 5px;
+  --radius-md: 8px;
+
+  /* Tactile Warm Paper Elevation (zero colored neon glows) */
+  --shadow-paper:
+    0 12px 34px hsla(28, 30%, 14%, 0.18),
+    0 2px 8px hsla(28, 30%, 14%, 0.10);
+  --shadow-control:
+    0 2px 8px hsla(28, 28%, 16%, 0.12),
+    inset 0 1px 0 hsla(42, 60%, 96%, 0.65);
+
+  /* Motion */
+  --ease-paper: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-med: 240ms;
+}

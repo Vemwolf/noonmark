@@ -1,0 +1,13 @@
+{
+  "type": "module",
+  "name": "noonmark",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/sim.test.mjs tests/build.test.mjs",
+    "verify": "node scripts/build.mjs && node --test tests/sim.test.mjs tests/build.test.mjs"
+  },
+  "devDependencies": {
+    "phaser": "^3.90.0"
+  }
+}
